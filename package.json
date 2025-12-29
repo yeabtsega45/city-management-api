@@ -1,0 +1,21 @@
+{
+  "name": "city-management-api",
+  "version": "1.0.0",
+  "description": "A CRUD REST API for managing cities",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "express",
+    "api",
+    "crud",
+    "cities"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
